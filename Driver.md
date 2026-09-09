@@ -60,16 +60,7 @@ Página de referência do **Time do Driver** (Raphael, William, Caio). Documenta
 | Conectividade | Cabo (USB) | Latência mínima, reconhecimento mais simples, menor risco de cronograma frente a Bluetooth |
 | Implementação do driver | módulo de kernel USB
 
-## Arquitetura
 
-```mermaid
-flowchart TD
-    A["Joystick com acelerômetro<br/>(protocolo SNES)"] --> B["Firmware do microcontrolador<br/>(empacota botões + acelerômetro via USB)"]
-    B --> C["snes_joystick_driver.ko"]
-    C --> D["Subsistema de Input do Linux"]
-    D --> E["AOSP]
-    E --> F["App de controle do braço robótico"]
-```
 
 O driver é um `usb_driver` registrado no kernel, com quatro partes principais:
 
