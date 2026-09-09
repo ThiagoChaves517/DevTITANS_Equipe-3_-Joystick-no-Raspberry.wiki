@@ -1,5 +1,5 @@
 <html><head></head><body><h1>Driver do Joystick — Equipe 03</h1>
-<p>Página de referência do <strong>Time do Driver</strong> (Raphael, William, Caio). Documenta as decisões de arquitetura, o funcionamento do módulo de kernel e o passo a passo de build/teste.</p>
+<p>Página de referência do <strong>Time do Driver</strong>. Documenta as decisões de arquitetura, o funcionamento do módulo de kernel e o passo a passo de build/teste.</p>
 <h2>Decisões da equipe</h2>
 
 Decisão | Escolha | Justificativa
